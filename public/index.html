@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Gestión de Clientes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sistema de Gestión de Clientes</h1>
+
+<div class="secciones">
+
+<!-- CREAR -->
+<section class="panel">
+
+<h2>Crear Cliente</h2>
+
+<input id="rut" placeholder="RUT">
+<input id="nombre" placeholder="Nombre">
+<input id="edad" placeholder="Edad">
+
+<button onclick="crear()">Crear cliente</button>
+
+</section>
+
+
+<!-- MODIFICAR -->
+<section class="panel">
+
+<h2>Modificar Nombre</h2>
+
+<input id="rutMod" placeholder="RUT">
+<input id="nombreMod" placeholder="Nuevo nombre">
+
+<button onclick="modificar()">Modificar</button>
+
+</section>
+
+
+<!-- ELIMINAR -->
+<section class="panel">
+
+<h2>Eliminar Cliente</h2>
+
+<input id="rutDel" placeholder="Eliminar por RUT">
+<button class="delete" onclick="eliminarRut()">Eliminar por RUT</button>
+
+<input id="edadDel" placeholder="Eliminar por edad">
+<button class="delete" onclick="eliminarEdad()">Eliminar por edad</button>
+
+<input id="edadMinDel" placeholder="Edad mínima">
+<input id="edadMaxDel" placeholder="Edad máxima">
+
+<button class="delete" onclick="eliminarRango()">Eliminar por rango</button>
+
+</section>
+
+
+<!-- BUSCAR -->
+<section class="panel">
+
+<h2>Buscar Clientes</h2>
+
+<input id="rutBuscar" placeholder="Buscar por RUT">
+<button onclick="buscarRut()">Buscar</button>
+
+<input id="edadBuscar" placeholder="Buscar por edad">
+<button onclick="buscarEdad()">Buscar</button>
+
+<input id="edadMinBuscar" placeholder="Edad mínima">
+<input id="edadMaxBuscar" placeholder="Edad máxima">
+<button onclick="buscarRango()">Buscar por rango</button>
+
+<input id="nombreBuscar" placeholder="Buscar por nombre">
+<button onclick="buscarNombre()">Buscar</button>
+
+</section>
+
+</div>
+
+
+<!-- TABLA DE CLIENTES -->
+
+<div class="tabla-clientes">
+
+<div class="tabla-header">
+<h2>Clientes Registrados</h2>
+<button onclick="listar()">Actualizar</button>
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Nombre</th>
+<th>RUT</th>
+<th>Edad</th>
+</tr>
+</thead>
+
+<tbody id="lista"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
